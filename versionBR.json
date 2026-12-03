@@ -1,18 +1,26 @@
 {
-  "Backup_AGN": {
-    "versionMinima": "6.61.0",
-    "versionActual": "6.61.0",
+  "AGN_Datos": {
+    "versionMinima": "2.0.0",
+    "versionActual": "2.0.0",
     "bloquearVersionesAnteriores": true,
     "versionesBloqueadas": [],
-    "mensaje": "Esta versión del script ha quedado obsoleta. ¡Descarga la versión más reciente!",
+    "mensaje": "Esta versión del programa ha quedado obsoleta. Descarga la versión más reciente.",
+    "urlActualizacion": "https://sermicro.sharepoint.com/sites/ANCERT"
+  },
+  "Backup_AGN": {
+    "versionMinima": "6.63.160",
+    "versionActual": "6.63.160",
+    "bloquearVersionesAnteriores": true,
+    "versionesBloqueadas": [],
+    "mensaje": "Esta versión del programa ha quedado obsoleta. Descarga la versión más reciente.",
     "urlActualizacion": "https://sermicro.sharepoint.com/sites/ANCERT"
   },
   "Restore_AGN": {
-    "versionMinima": "6.61.0",
-    "versionActual": "6.61.0",
+    "versionMinima": "6.63.160",
+    "versionActual": "6.63.160",
     "bloquearVersionesAnteriores": true,
     "versionesBloqueadas": [],
-    "mensaje": "Esta versión del script ha quedado obsoleta. ¡Descarga la versión más reciente!",
+    "mensaje": "Esta versión del programa ha quedado obsoleta. Descarga la versión más reciente.",
     "urlActualizacion": "https://sermicro.sharepoint.com/sites/ANCERT"
   }
 }
