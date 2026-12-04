@@ -1,0 +1,10 @@
+{
+  "AGN_Instalacion": {
+    "versionMinima": "2.0.0",
+    "versionActual": "2.0.0",
+    "bloquearVersionesAnteriores": true,
+    "versionesBloqueadas": [],
+    "mensaje": "Esta versión del programa ha quedado obsoleta. Descarga la versión más reciente.",
+    "urlActualizacion": "https://sermicro.sharepoint.com/sites/ANCERT"
+  }
+}
